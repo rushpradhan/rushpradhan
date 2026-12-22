@@ -1,8 +1,6 @@
 <a href="https://rushpradhan.github.io"><img src="banner.png" alt="Rush Pradhan: mechanical design, simulation, prototyping and data" width="100%"></a>
 
-I'm passionate about building machines and understanding how they work, from the first sketch to the workshop floor.
-
-Studying industrial engineering at **Grenoble INP, France**, and always learning.
+## If we know what we're building and why, we can figure out the how together.
 
 **[See my full portfolio](https://rushpradhan.github.io)** · **[LinkedIn](https://www.linkedin.com/in/rush-pradhan/)**
 
@@ -11,7 +9,7 @@ Studying industrial engineering at **Grenoble INP, France**, and always learning
 | Project | What I did | Tools |
 |---|---|---|
 | **Electric lightweight vehicle**<br>G-SCOP laboratory, 2026 | Built and commissioned in 3 months with the project team, from incoming parts to final tests | Inspection, e-drive integration, 5S |
-| **Machine failure prediction**<br>Team of 4, 2026 | Trained models that warn when a machine is about to fail, by comparing five types on 10,000 machine records | R, machine learning |
+| **Machine failure prediction**<br>Team of 4, 2026 | Compared five types of model on 10,000 machine records, to warn when a machine is about to fail | R, machine learning |
 | **Chassis and front suspension**<br>Small-V, team of 6, 2025 to 2026 | Simulated the chassis under static, impact and torsion loads; designed the double-wishbone suspension | ANSYS, SOLIDWORKS |
 | **Nutcracker for metal 3D printing**<br>Team of 5, ongoing | Topology optimisation, shape rebuild, print direction and supports | Altair Inspire, Rhino |
 | **VR training for EV battery packs**<br>Individual, ongoing | Training process and a 42-part pack model, so technicians can practise safely | SkyReal VR, FMEA |
@@ -27,4 +25,4 @@ Studying industrial engineering at **Grenoble INP, France**, and always learning
 **Design and simulation:** SOLIDWORKS, ANSYS, Altair Inspire, Rhino, FlexSim, GD&T<br>
 **Data:** R, machine learning, statistics, SQL, Python (basics)<br>
 **Workshop and quality:** inspection, metrology, FMEA, 5S, welding, lathe, drilling and milling<br>
-**Languages:** English (C1), French (B1), Nepali (native)
+**Languages:** English (C1), French (B1), Nepali (native), Hindi
