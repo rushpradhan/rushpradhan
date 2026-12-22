@@ -1,8 +1,8 @@
-<a href="https://rushpradhan.github.io"><img src="banner.png" alt="Rush Pradhan: mechanical design, simulation, prototyping and production data" width="100%"></a>
+<a href="https://rushpradhan.github.io"><img src="banner.png" alt="Rush Pradhan: mechanical design, simulation, prototyping and data" width="100%"></a>
 
-I take machines from concept to tested prototype: design, simulation, hands-on building, and data analysis to find where a process loses time or misses failures.
+I'm passionate about building machines and understanding how they work, from the first sketch to the workshop floor.
 
-Master's student in industrial engineering at **Grenoble INP, France**.
+Studying industrial engineering at **Grenoble INP, France**, and always learning.
 
 **[See my full portfolio](https://rushpradhan.github.io)** · **[LinkedIn](https://www.linkedin.com/in/rush-pradhan/)**
 
@@ -15,13 +15,6 @@ Master's student in industrial engineering at **Grenoble INP, France**.
 | **Chassis and front suspension**<br>Small-V, team of 6, 2025 to 2026 | Simulated the chassis under static, impact and torsion loads; designed the double-wishbone suspension | ANSYS, SOLIDWORKS |
 | **Nutcracker for metal 3D printing**<br>Team of 5, ongoing | Topology optimisation, shape rebuild, print direction and supports | Altair Inspire, Rhino |
 | **VR training for EV battery packs**<br>Individual, ongoing | Training process and a 42-part pack model, so technicians can practise safely | SkyReal VR, FMEA |
-
-## Interactive 3D drawings
-
-Machines you can slow down, step through and turn around in your browser:
-
-- [How an electric car charges](https://rushpradhan.github.io/ev-charging.html)
-- [How a film projector freezes every frame](https://rushpradhan.github.io/film-projector.html)
 
 ## Published papers
 
